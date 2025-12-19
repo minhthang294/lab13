@@ -1,0 +1,40 @@
+/* Đảm bảo carousel có chiều cao hiển thị phù hợp */
+.carousel-item {
+    height: 100vh; /* Chiều cao toàn màn hình */
+    min-height: 500px;
+    background-color: #000; /* Màu nền dự phòng [cite: 162] */
+}
+
+/* Định dạng chung cho các lớp hình nền [cite: 163, 169, 173] */
+.bg-img1, .bg-img2, .bg-img3 {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Các lớp cụ thể cho từng slide [cite: 161-175] */
+.bg-img1 {
+    background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');
+}
+
+.bg-img2 {
+    background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1920&q=80');
+}
+
+.bg-img3 {
+    background-image: url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1920&q=80');
+}
+
+/* Khoảng cách cho phần nội dung phía dưới navbar fixed */
+body {
+    padding-top: 3rem;
+}
+
+.carousel {
+    margin-bottom: 4rem;
+}
+
+.carousel-caption {
+    bottom: 3rem;
+    z-index: 10;
+}
